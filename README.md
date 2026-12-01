@@ -77,8 +77,8 @@ Empathize ──► Define ──► Ideate ──► Prototype ──► Test
 
 ## 👥 Team Browny
 
-- **Nelson Renalt Handoko**
-- Devina Wiyani Cahyadi
+- **Nelson Renalt Handoko** ([@nelsonrenalt](https://github.com/nelsonrenalt))
+- **Devina Wiyani Cahyadi** ([@devinawiyani-cahyadi](https://github.com/devinawiyani-cahyadi))
 
 ## 📁 Repository Contents
 
