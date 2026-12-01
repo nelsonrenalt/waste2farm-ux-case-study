@@ -29,7 +29,7 @@ Perbandingan antara [proposal asli](original/ITTODAY2026_UXToday_Browny_Waste2Fa
 - Tabel target pengguna diberi garis dan header.
 - Pengantar bagian E kini menyebut kelima analisis (termasuk navigasi).
 - Nama tahap *design thinking* diseragamkan (*empathize, define, ideate, prototype, test*).
-- **Lampiran** kini memuat tangkapan layar 5 tampilan utama prototipe, bukan hanya tautan.
+- **Lampiran** kini memuat tautan video demo YouTube dan tangkapan layar 5 tampilan utama prototipe, bukan hanya tautan Figma.
 
 ## Belum diubah (perlu data dari tim)
 

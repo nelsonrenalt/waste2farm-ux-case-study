@@ -4,7 +4,14 @@
 
 > 🏆 Submission for **UX Today — IT Today 2026** (theme: *Agriculture Innovation*) · Team **Browny**, BINUS University.
 
-🔗 **[Try the interactive Figma prototype](https://www.figma.com/proto/YiGStWfQbRmKF8l5YQ3eGP/Untitled?node-id=0-1&t=s7R2YN2FQKx8aUGC-1)** · 📄 **[Read the proposal (PDF, Bahasa Indonesia)](docs/ITTODAY2026_UXToday_Browny_Waste2Farm_Revisi.pdf)**
+🎬 **[Watch the video demo on YouTube](https://youtu.be/8kKX7fVI3A8)** · 🔗 **[Try the interactive Figma prototype](https://www.figma.com/proto/YiGStWfQbRmKF8l5YQ3eGP/Untitled?node-id=0-1&t=s7R2YN2FQKx8aUGC-1)** · 📄 **[Read the proposal (PDF, Bahasa Indonesia)](docs/ITTODAY2026_UXToday_Browny_Waste2Farm_Revisi.pdf)**
+
+<p align="center">
+  <a href="https://youtu.be/8kKX7fVI3A8">
+    <img src="https://img.youtube.com/vi/8kKX7fVI3A8/hqdefault.jpg" width="480" alt="Waste2Farm video demo — click to watch on YouTube">
+  </a>
+  <br><sub>▶️ Click to watch the Waste2Farm video demo</sub>
+</p>
 
 <p align="center">
   <img src="screenshots/01-onboarding.png" width="18%" alt="Onboarding">
