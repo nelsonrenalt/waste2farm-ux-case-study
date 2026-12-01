@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Proposal Pengembangan Aplikasi Waste2Farm</title>
+<style>
+  @page { size: A4; margin: 3cm 3cm 3cm 4cm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 12pt; line-height: 1.5; color: #000; }
+  h1 { font-size: 14pt; text-align: center; margin: 0; }
+  h2 { font-size: 12pt; margin: 18pt 0 6pt; }
+  h3 { font-size: 12pt; margin: 12pt 0 4pt; }
+  p { text-align: justify; text-indent: 1.25cm; margin: 0 0 6pt; }
+  p.ni { text-indent: 0; }
+  ol, ul { margin: 0 0 6pt; padding-left: 1.0cm; }
+  li { text-align: justify; margin-bottom: 3pt; }
+  .cover { height: 23cm; display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; page-break-after: always; }
+  .cover table td { padding: 2pt 8pt; text-align: left; }
+  .pb { page-break-before: always; }
+  table.data { border-collapse: collapse; width: 100%; margin: 6pt 0 10pt; }
+  table.data th, table.data td { border: 1px solid #000; padding: 4pt 6pt; vertical-align: top; text-align: left; }
+  table.data th { background: #e8f0e8; }
+  .ref p { text-indent: -1.25cm; padding-left: 1.25cm; text-align: left; }
+  .shots { display: flex; justify-content: space-between; gap: 6pt; margin-top: 8pt; }
+  .shots figure { margin: 0; text-align: center; width: 19%; }
+  .shots img { width: 100%; height: 7.5cm; object-fit: contain; }
+  .shots figcaption { font-size: 9pt; line-height: 1.2; margin-top: 3pt; }
+  a { color: #000; word-break: break-all; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div>
+    <h1>PROPOSAL</h1>
+    <h1>PENGEMBANGAN APLIKASI WASTE2FARM</h1>
+    <p class="ni" style="text-align:center;margin-top:12pt">Tema: <i>Agriculture Innovation</i></p>
+  </div>
+  <div>
+    <p class="ni" style="text-align:center">Oleh:</p>
+    <table>
+      <tr><td>Nama Tim</td><td>:</td><td>Browny</td></tr>
+      <tr><td>Universitas</td><td>:</td><td>Universitas Bina Nusantara</td></tr>
+      <tr><td>Anggota 1</td><td>:</td><td>Nelson Renalt Handoko</td></tr>
+      <tr><td>Anggota 2</td><td>:</td><td>Devina Wiyani Cahyadi</td></tr>
+    </table>
+  </div>
+  <div><b>JAKARTA<br>2026</b></div>
+</div>
+
+<h2>A. Abstrak</h2>
+<p>Saat ini, limbah organik yang berasal dari restoran, hotel, supermarket, dan sektor sejenis masih belum dikelola dengan baik, khususnya di Indonesia. Sebagian besar sampah yang dihasilkan oleh masyarakat merupakan sampah organik (Citarum Harum Juara, 2024), dan limbah tersebut sebagian besar berakhir di tempat pembuangan akhir (TPA). Padahal, limbah organik dapat dikelola dan dimanfaatkan sebagai bahan baku pupuk kompos (Azhar et al., 2024). Pemanfaatan ini dapat membantu petani memperoleh material organik dengan harga terjangkau dan pasokan yang stabil, sehingga diharapkan dapat mengurangi ketergantungan terhadap pupuk kimia yang berbahaya bagi kesehatan dan lingkungan.</p>
+<p>Aplikasi Waste2Farm dirancang sebagai platform <i>marketplace</i> digital yang menghubungkan pihak penghasil limbah organik, seperti restoran, hotel, dan supermarket, dengan pihak yang membutuhkan material organik, seperti petani. Melalui aplikasi ini, penghasil limbah dapat menjual limbah organiknya sehingga limbah yang biasanya dibuang tanpa nilai kini memiliki nilai ekonomi. Di sisi lain, petani dapat memperoleh material organik dengan mudah dan terjangkau.</p>
+<p>Proposal ini menjabarkan latar belakang masalah, tujuan pengembangan, metodologi perancangan, serta analisis desain sistem Waste2Farm. Sistem ini diharapkan dapat meningkatkan efisiensi ekonomi sirkular, menekan penggunaan pupuk kimia di sektor pertanian, dan mempermudah pasokan material organik bagi pihak yang membutuhkan.</p>
+
+<h2>B. Latar Belakang Masalah</h2>
+<p>Sebagai negara agraris, Indonesia masih menghadapi sejumlah persoalan yang belum terselesaikan. Sektor jasa makanan dan ritel seperti restoran, hotel, dan supermarket menghasilkan limbah organik dalam jumlah besar, antara lain kulit sayur, kulit buah, sisa bahan makanan, dan produk kedaluwarsa yang masih dapat diolah. Sebagian besar limbah organik tersebut dibuang ke TPA (Yusmama et al., 2024), padahal limbah organik yang menumpuk dapat menghasilkan emisi gas metana yang merusak lingkungan (Kementerian Lingkungan Hidup, 2026).</p>
+<p>Di sisi lain, petani skala kecil hingga menengah masih bergantung pada pupuk kimia karena terbatasnya akses terhadap bahan baku kompos organik. Ketergantungan ini berdampak pada meningkatnya biaya produksi pertanian serta menurunnya kualitas dan kesuburan tanah dalam jangka panjang akibat residu kimia (Asrul et al., 2025).</p>
+<p>Kesenjangan utama yang dapat diidentifikasi adalah belum adanya sistem yang secara khusus mempertemukan penghasil limbah organik dengan pengguna akhir (petani) secara efisien, transparan, dan saling menguntungkan. Saat ini, jangkauan distribusi limbah organik masih sangat terbatas sehingga potensi ekonomi sirkular dari limbah organik belum dimanfaatkan secara optimal. Berdasarkan permasalahan tersebut, dibutuhkan solusi digital yang mampu menghubungkan kedua pihak, mendukung sektor pertanian secara berkelanjutan, sekaligus mendorong pengelolaan limbah yang lebih bertanggung jawab.</p>
+
+<h2>C. Tujuan dan Hasil yang Ingin Dicapai</h2>
+<p class="ni">Sistem Waste2Farm dirancang dengan tujuan sebagai berikut.</p>
+<ol>
+  <li>Menyediakan platform <i>marketplace</i> digital yang menjembatani penghasil limbah organik, seperti restoran, hotel, dan supermarket, dengan pihak yang membutuhkan bahan baku kompos organik.</li>
+  <li>Membantu penghasil limbah organik mengelola limbahnya secara lebih efisien serta membuka peluang nilai ekonomi tambahan.</li>
+  <li>Memperluas jangkauan dan mempermudah akses terhadap material organik yang dibutuhkan sebagai bahan baku kompos.</li>
+  <li>Mengurangi penggunaan pupuk kimia melalui ketersediaan bahan baku kompos organik yang lebih terjangkau.</li>
+</ol>
+<p class="ni">Hasil yang ingin dicapai dari sistem Waste2Farm adalah sebagai berikut.</p>
+<ol>
+  <li>Prototipe aplikasi <i>marketplace</i> digital yang fungsional serta siap diuji coba dan dievaluasi.</li>
+  <li>Alur transaksi yang jelas antara penjual dan pembeli, mulai dari pendaftaran, pemesanan, hingga pengelolaan transaksi.</li>
+  <li>Model bisnis berkelanjutan yang memberikan manfaat ekonomi bagi seluruh pihak yang terlibat.</li>
+  <li>Kontribusi nyata dalam mengurangi emisi gas metana dari limbah organik serta ketergantungan terhadap pupuk kimia.</li>
+</ol>
+
+<h2>D. Metodologi</h2>
+<p>Pengembangan sistem Waste2Farm menggunakan kerangka <i>design thinking</i> yang terdiri atas tahap <i>empathize</i>, <i>define</i>, <i>ideate</i>, <i>prototype</i>, dan <i>test</i>. Kerangka ini dipilih agar solusi yang dihasilkan lebih matang dan benar-benar memenuhi kebutuhan pengguna. Tahapan yang dilakukan adalah sebagai berikut.</p>
+<ol>
+  <li><b><i>Empathize</i></b>: pengembang mengidentifikasi kebutuhan calon pengguna dari kedua pihak, yaitu penghasil limbah dan petani, melalui studi kasus pengelolaan limbah organik yang sudah ada.</li>
+  <li><b><i>Define</i></b>: pengembang merumuskan inti permasalahan, kemudian menyusun kebutuhan fungsional dan nonfungsional sistem.</li>
+  <li><b><i>Ideate</i></b>: pengembang mengkaji lebih dalam fitur dan alur sistem, serta menetapkan model bisnis.</li>
+  <li><b><i>Prototype</i></b>: pengembang mewujudkan rancangan sistem dalam bentuk prototipe interaktif yang dapat disimulasikan kepada calon pengguna.</li>
+  <li><b><i>Test</i></b>: pengembang menguji <i>usability</i> prototipe kepada calon pengguna, mengumpulkan masukan, dan melakukan iterasi perbaikan desain berdasarkan hasil evaluasi.</li>
+</ol>
+<p>Pendekatan iteratif digunakan agar pengembangan Waste2Farm tetap fleksibel terhadap perubahan kebutuhan pengguna dan memungkinkan validasi konsep secara bertahap sebelum memasuki tahap pengembangan sistem secara penuh.</p>
+
+<h2>E. Analisis Desain Produk</h2>
+<p>Pengembang melakukan beberapa analisis untuk memperoleh data dan informasi penting bagi keberhasilan pengembangan Waste2Farm, yaitu analisis target pengguna, platform yang digunakan, skenario penggunaan produk, batasan aplikasi, dan struktur navigasi. Hasil analisis dijabarkan sebagai berikut.</p>
+
+<h3>1. Target Pengguna</h3>
+<table class="data">
+  <tr><th style="width:32%">Segmen Pengguna</th><th>Deskripsi Pengguna</th></tr>
+  <tr><td>Petani (Pembeli)</td><td>Petani skala kecil hingga menengah yang membutuhkan material organik sebagai bahan baku pupuk organik dengan harga terjangkau dan pasokan yang konsisten.</td></tr>
+  <tr><td>Penghasil Limbah (Penjual)</td><td>Restoran, hotel, supermarket, toko roti, dan usaha sejenis yang secara rutin menghasilkan limbah organik, seperti sisa sayur, kulit buah, sisa bahan makanan, dan produk kedaluwarsa.</td></tr>
+</table>
+
+<h3>2. Platform yang Digunakan</h3>
+<p>Waste2Farm difokuskan sebagai aplikasi <i>mobile</i> untuk sistem operasi Android dan iOS. Platform ini dipilih agar pengguna dapat mengakses aplikasi kapan pun dan di mana pun melalui ponsel, memudahkan penggunaan di lapangan, serta mendukung notifikasi secara <i>real-time</i>.</p>
+
+<h3>3. Skenario Penggunaan Produk</h3>
+<ul>
+  <li><b>Penghasil limbah</b>: sebuah restoran menghasilkan limbah organik, seperti sisa makanan dan kulit sayur, dalam jumlah besar setiap hari. Restoran tersebut mendaftarkan limbahnya di Waste2Farm dengan informasi estimasi berat, harga jual, dan foto kondisi limbah. Sistem menampilkan limbah tersebut kepada calon pembeli. Setelah ada pesanan, restoran menerima pembayaran secara digital melalui platform, lalu mengirimkan limbah sesuai jadwal yang telah disepakati dengan pembeli.</li>
+  <li><b>Pembeli</b>: seorang petani sedang mencari bahan baku kompos berupa limbah organik. Petani tersebut membuka Waste2Farm, mencari limbah organik yang dijual, membandingkan harga dari beberapa penjual, memilih limbah yang sesuai, melakukan pemesanan dan pembayaran, lalu menyepakati jadwal pengiriman dengan penjual.</li>
+</ul>
+
+<h3>4. Batasan Aplikasi</h3>
+<ul>
+  <li>Sistem hanya melayani limbah organik yang aman dan layak diolah menjadi kompos. Limbah nonorganik dan limbah bahan berbahaya dan beracun (B3) tidak diperjualbelikan.</li>
+  <li>Kelayakan dan kualitas limbah organik dinilai berdasarkan deskripsi dan foto dari penjual, sehingga kualitas limbah menjadi tanggung jawab bersama penjual dan pembeli pada saat serah terima.</li>
+  <li>Pengiriman limbah organik mengandalkan koordinasi jadwal antara penjual dan pembeli.</li>
+  <li>Pada tahap awal, pembayaran menggunakan metode digital yang umum, seperti transfer bank dan <i>virtual account</i>, sebelum diintegrasikan dengan <i>payment gateway</i> yang lebih kompleks.</li>
+</ul>
+
+<h3>5. Navigasi</h3>
+<p>Struktur navigasi Waste2Farm dirancang sederhana agar mudah digunakan. Alur navigasi utama dijabarkan sebagai berikut.</p>
+<ul>
+  <li><b>Halaman <i>onboarding</i></b>: memperkenalkan visi dan misi Waste2Farm kepada pengguna.</li>
+  <li><b>Halaman registrasi dan <i>login</i></b>: pengguna memilih perannya, yaitu sebagai penghasil limbah atau pembeli, lalu mengisi informasi yang diperlukan. Pengguna yang belum memiliki akun diarahkan untuk mendaftar terlebih dahulu.</li>
+  <li><b>Halaman beranda</b>: menampilkan daftar limbah organik yang dijual, lengkap dengan foto, lokasi, dan harga.</li>
+  <li><b>Halaman pesanan</b>: menampilkan seluruh transaksi pembeli serta memungkinkan pembeli melacak status pengiriman, menghubungi penjual, dan menyelesaikan pesanan.</li>
+  <li><b>Halaman profil</b>: menampilkan data pengguna dan memungkinkan pengguna mengubah data diri dan alamat, melihat riwayat transaksi, mengatur metode pembayaran, mengakses pengaturan aplikasi, menghubungi pusat bantuan, serta keluar dari akun.</li>
+  <li><b>Halaman pendaftaran toko</b>: penjual memasukkan informasi toko, seperti nama toko, foto profil toko, dan slogan.</li>
+  <li><b>Halaman <i>dashboard</i> toko</b>: menampilkan informasi penting bagi penjual, seperti total penjualan, pesanan aktif, dan daftar produk.</li>
+  <li><b>Halaman tambah produk</b>: penjual mendaftarkan produk yang akan dijual beserta informasi produk yang diperlukan.</li>
+  <li><b>Halaman profil toko</b>: penjual dapat melihat dan mengubah informasi toko serta mengakses pengaturan aplikasi.</li>
+</ul>
+
+<h2>F. Kesimpulan</h2>
+<p>Waste2Farm dikembangkan sebagai platform <i>marketplace</i> digital untuk mengatasi pengelolaan limbah organik yang belum optimal dan terbatasnya akses terhadap material organik sebagai bahan baku kompos. Dengan menjembatani kedua pihak, Waste2Farm berpotensi mendorong ekonomi sirkular di sektor agribisnis, memberikan nilai tambah ekonomi bagi penghasil limbah, dan mendukung pertanian yang lebih ramah lingkungan melalui pengurangan penggunaan pupuk kimia.</p>
+<p>Melalui pendekatan pengembangan yang iteratif, desain yang sederhana, dan orientasi pada kebutuhan pengguna, Waste2Farm diharapkan dapat menjadi pelopor inovasi teknologi di sektor pertanian serta memberikan dampak nyata bagi kesehatan lingkungan dan kesejahteraan petani di Indonesia.</p>
+
+<div class="ref">
+<h2>G. Daftar Pustaka</h2>
+<p>Asrul, Liputo, B., &amp; Hamka. (2025). Peningkatan kapasitas petani dalam pembuatan pupuk organik cair (POC) ramah lingkungan di Desa Rumah Tiga, Kota Ambon, Provinsi Maluku. <i>Jurnal Riset dan Pengabdian Interdisipliner, 2</i>(3), 638–644. <a href="https://doi.org/10.37905/jrpi.v2i3.33489">https://doi.org/10.37905/jrpi.v2i3.33489</a></p>
+<p>Azhar, Sarfirriska, Nuriyah, R. P., Maesanah, W., Khaerurrafiah, E., Utami, C. R., Wibowo, R. D. K., Mahesa, M. A., Sari, P., Muammar, L. M. A., &amp; Scabra, A. R. (2024). Pemanfaatan limbah organik sebagai pupuk kompos dan pupuk organik cair (POC) di kawasan wisata Desa Bayan. <i>JPPI, 4</i>(1), 23–32.</p>
+<p>Citarum Harum Juara. (2024, Maret 6). <i>2025, sampah organik dilarang dibuang ke seluruh TPA di Indonesia</i>. <a href="https://citarumharum.jabarprov.go.id/2025-sampah-organik-dilarang-dibuang-ke-seluruh-tpa-di-indonesia/">https://citarumharum.jabarprov.go.id/2025-sampah-organik-dilarang-dibuang-ke-seluruh-tpa-di-indonesia/</a></p>
+<p>Kementerian Lingkungan Hidup. (2026, Mei 19). <i>Dari dapur rumah hingga krisis iklim: Ancaman sunyi gas metana di balik sampah kota</i>. <a href="https://kemenlh.go.id/news/detail/dari-dapur-rumah-hingga-krisis-iklim-ancaman-sunyi-gas-metana-di-balik-sampah-kota">https://kemenlh.go.id/news/detail/dari-dapur-rumah-hingga-krisis-iklim-ancaman-sunyi-gas-metana-di-balik-sampah-kota</a></p>
+<p>Yusmama, W. M., Widiyanto, H., Rohmah, S. N., &amp; Akbarsyah, M. A. (2024). Urgensi reduksi sampah organik sebelum dibuang ke TPA dalam kerangka ekonomi sirkular di Kota Surakarta. <i>Jurnal Bengawan Solo: Pusat Kajian Riset dan Inovasi Daerah Kota Surakarta, 3</i>(2), 72–87. <a href="https://doi.org/10.58684/jbs.v3i2.82">https://doi.org/10.58684/jbs.v3i2.82</a></p>
+</div>
+
+<h2 class="pb">H. Lampiran</h2>
+<p class="ni">Prototipe interaktif sistem Waste2Farm dapat diakses melalui tautan berikut:<br>
+<a href="https://www.figma.com/proto/YiGStWfQbRmKF8l5YQ3eGP/Untitled?node-id=0-1&amp;t=s7R2YN2FQKx8aUGC-1">https://www.figma.com/proto/YiGStWfQbRmKF8l5YQ3eGP/Untitled?node-id=0-1&amp;t=s7R2YN2FQKx8aUGC-1</a></p>
+<p class="ni">Beberapa tampilan utama prototipe:</p>
+<div class="shots">
+  <figure><img src="../screenshots/01-onboarding.png"><figcaption>Gambar 1. <i>Onboarding</i></figcaption></figure>
+  <figure><img src="../screenshots/02-pilih-peran.png"><figcaption>Gambar 2. Pilih Peran</figcaption></figure>
+  <figure><img src="../screenshots/03-beranda.png"><figcaption>Gambar 3. Beranda</figcaption></figure>
+  <figure><img src="../screenshots/04-pesanan.png"><figcaption>Gambar 4. Pesanan</figcaption></figure>
+  <figure><img src="../screenshots/05-profil.png"><figcaption>Gambar 5. Profil</figcaption></figure>
+</div>
+
+</body>
+</html>
