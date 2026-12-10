@@ -1,16 +1,16 @@
-# 🌱 Waste2Farm — Organic Waste Marketplace (UX Case Study)
+# Waste2Farm — Organic Waste Marketplace (UX Case Study)
 
 **Waste2Farm** is a mobile marketplace concept that turns food-industry waste into farm value. It connects **organic-waste producers** (restaurants, hotels, supermarkets, bakeries) with **farmers** who need affordable raw material for compost. This supports a circular economy, cuts methane emissions from landfills, and reduces dependence on chemical fertilisers.
 
-> 🏆 Submission for **UX Today — IT Today 2026** (theme: *Agriculture Innovation*) · Team **Browny**, BINUS University.
+> Submission for **UX Today — IT Today 2026** (theme: *Agriculture Innovation*) · Team **Browny**, BINUS University.
 
-🎬 **[Watch the video demo on YouTube](https://youtu.be/8kKX7fVI3A8)** · 🔗 **[Try the interactive Figma prototype](https://www.figma.com/proto/YiGStWfQbRmKF8l5YQ3eGP/Untitled?node-id=0-1&t=s7R2YN2FQKx8aUGC-1)** · 📄 **[Read the proposal (PDF, Bahasa Indonesia)](docs/ITTODAY2026_UXToday_Browny_Waste2Farm_Revisi.pdf)**
+**[Watch the video demo on YouTube](https://youtu.be/8kKX7fVI3A8)** · **[Try the interactive Figma prototype](https://www.figma.com/proto/YiGStWfQbRmKF8l5YQ3eGP/Untitled?node-id=0-1&t=s7R2YN2FQKx8aUGC-1)** · **[Read the proposal (PDF, Bahasa Indonesia)](docs/ITTODAY2026_UXToday_Browny_Waste2Farm_Revisi.pdf)**
 
 <p align="center">
   <a href="https://youtu.be/8kKX7fVI3A8">
     <img src="https://img.youtube.com/vi/8kKX7fVI3A8/hqdefault.jpg" width="480" alt="Waste2Farm video demo — click to watch on YouTube">
   </a>
-  <br><sub>▶️ Click to watch the Waste2Farm video demo</sub>
+  <br><sub>Click to watch the Waste2Farm video demo</sub>
 </p>
 
 <p align="center">
@@ -23,18 +23,18 @@
 
 ---
 
-## 🎯 The Problem
+## The Problem
 
-- 🗑️ Most household and commercial waste in Indonesia is **organic**, and most of it still goes to landfill, where it releases **methane**.
-- 🍽️ Restaurants, hotels, and supermarkets produce large volumes of vegetable scraps, fruit peels, food leftovers, and expired products every day, with **no channel to sell them**.
-- 🌾 Small and mid-scale farmers rely on **chemical fertiliser** because compost raw material is hard to get. This raises costs and degrades soil over time.
-- 🔗 **The gap:** no system matches waste producers with farmers efficiently, transparently, and to both sides' benefit.
+- Most household and commercial waste in Indonesia is **organic**, and most of it still goes to landfill, where it releases **methane**.
+- Restaurants, hotels, and supermarkets produce large volumes of vegetable scraps, fruit peels, food leftovers, and expired products every day, with **no channel to sell them**.
+- Small and mid-scale farmers rely on **chemical fertiliser** because compost raw material is hard to get. This raises costs and degrades soil over time.
+- **The gap:** no system matches waste producers with farmers efficiently, transparently, and to both sides' benefit.
 
-## 💡 The Solution
+## The Solution
 
 A two-sided marketplace app (Android & iOS):
 
-| 🏪 Waste Producer (Seller) | 🧑‍🌾 Farmer (Buyer) |
+| Waste Producer (Seller) | Farmer (Buyer) |
 |---|---|
 | Register a store and list waste with estimated weight, price per kg, and condition photos | Browse listings by category (vegetable scraps, fruit peels, coffee grounds, bakery waste…) |
 | Track total sales, active orders, and products from a store dashboard | Compare prices, distance, and seller ratings |
@@ -50,7 +50,7 @@ A two-sided marketplace app (Android & iOS):
 - **My Orders**: *Active / Completed / Cancelled* tabs with status badges (*Processing, In Transit*), delivery estimates, **Track**, **Contact Seller**, and **Confirm Receipt**
 - **Profile**: edit profile, addresses, transaction history, payment methods, settings, help centre
 
-## 🧭 Design Process
+## Design Process
 
 ```
 Empathize ──► Define ──► Ideate ──► Prototype ──► Test
@@ -71,16 +71,16 @@ Empathize ──► Define ──► Ideate ──► Prototype ──► Test
 
 ---
 
-## 🛠️ Tools & Skills
+## Tools & Skills
 
 `Figma` · Design Thinking · UX Research · Requirements Analysis · Information Architecture · User Flows · Mobile UI Design · Interactive Prototyping · Proposal Writing
 
-## 👥 Team Browny
+## Team Browny
 
 - **Nelson Renalt Handoko** ([@nelsonrenalt](https://github.com/nelsonrenalt))
 - **Devina Wiyani Cahyadi** ([@devinawiyani-cahyadi](https://github.com/devinawiyani-cahyadi))
 
-## 📁 Repository Contents
+## Repository Contents
 
 ```
 waste2farm-ux-case-study/
